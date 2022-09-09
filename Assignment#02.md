@@ -11,7 +11,8 @@
  - CSV파일 QGIS의 런던 지도 데이터와 조인  
 
 ![image](https://user-images.githubusercontent.com/112858519/189383598-c2863e8d-e861-453e-a432-54e049f287d7.png)
- - 런던 지도 데이터 레이어에 CSV파일 데이터 색으로 노출
+ - 런던 지도 데이터 레이어에 CSV파일 데이터 색으로 노출  
+
 ![image](https://user-images.githubusercontent.com/112858519/189383662-8d8d563a-43b6-4f50-b445-752d42a008ed.png)
 
 
