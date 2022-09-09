@@ -16,6 +16,6 @@
   - ### Reading Novels  
     노르웨이의 숲, 인간 실격, 마음, Etc...  
 ## 3. Assignment
-  - ### [Assignment#02](https://github.com/Gobongbop/Surveying-2/wiki/Assignment%2302)
+  - ### [Assignment#02 (QGIS)](https://github.com/Gobongbop/Surveying-2/wiki/Assignment%2302)
 
   
