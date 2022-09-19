@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/112858519/190443478-dc188483-d883-4400-acce-924666a6a3ca.png)
 
 <details>
-## <summary> 과정 사진& 스크립트 펼치기</summary> 
+<summary> ## 과정 사진& 스크립트 펼치기</summary> 
 
 ## 3.  따라해보기 (사진자료)
 
