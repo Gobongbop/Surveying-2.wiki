@@ -10,10 +10,11 @@
 <details>
 <summary> 과정 사진& 스크립트 펼치기</summary> 
 
-## 3.  따라해보기 (사진자료)
+## 3.  따라해보기 (사진자료)  
 
-<div markdown="1">  
-### Load data  
+<div markdown="1"> 
+ 
+* ## Load data  
 
 ![image](https://user-images.githubusercontent.com/112858519/190440495-100bbd9a-f377-4371-b244-1c34beca69b9.png)  
 
