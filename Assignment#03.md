@@ -12,7 +12,7 @@
 
 ## 3.  따라해보기 (사진자료)
 
-<div markdown="1">
+<div markdown="1">  
 ### Load data  
 
 ![image](https://user-images.githubusercontent.com/112858519/190440495-100bbd9a-f377-4371-b244-1c34beca69b9.png)  
@@ -34,7 +34,7 @@
 ![image](https://user-images.githubusercontent.com/112858519/190441235-3146d865-45e5-4a28-8752-a7a360dada00.png)
 
 ## 4. 스크립트
-~~
+~~~
 library(sf)
 library(tmap) 
 library(tmaptools)
