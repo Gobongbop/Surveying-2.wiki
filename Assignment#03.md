@@ -13,7 +13,8 @@
 ## 3.  따라해보기 (사진자료)
 
 <div markdown="1">
-* ### Load data
+* ### Load data  
+
 ![image](https://user-images.githubusercontent.com/112858519/190440495-100bbd9a-f377-4371-b244-1c34beca69b9.png)  
 
 ![image](https://user-images.githubusercontent.com/112858519/190440583-7f1a379a-0c40-4082-ba8b-957d44dd5410.png)  
