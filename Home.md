@@ -9,7 +9,7 @@
   - Served Military Service
 ## 2. Hobby
   - ### Powerlifting (Squat, Bench Press, Deadlift)
-    **Total: 452.5kg**  
+    **Total: 480kg**  
 
     ![image](https://user-images.githubusercontent.com/112858519/188445057-08c46a51-fb87-44c0-99e8-77377d8eda7d.png)  
     
